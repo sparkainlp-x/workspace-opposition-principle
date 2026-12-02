@@ -1,0 +1,27 @@
+OPPOSITION PRINCIPLE, REAL INPUT: yin-yang membranes (verified numbers)
+
+Opposite PRESENT (rings coupled, k > 0):
+  k=0.45 intact            joint 0.780 vs alone 0.900 effect -0.120 (hurts)  joint choice exists: True
+  k=0.45 amnesia           joint 0.450 vs alone 0.720 effect -0.270 (hurts)  joint choice exists: True
+  k=0.15 seed 7 amnesia    joint 0.812 vs alone 0.724 effect +0.088 (helps)  joint choice exists: True
+
+Opposite REMOVED (k = 0, rings alone):
+  No joint overlap value is defined. The two rings are independent;
+  there is no shared shape, no joint outcome to choose.
+  joint choice exists: False
+
+VERDICT
+  In every real case with the opposite present, the effect is
+  nonzero (intact -0.12, amnesia -0.27, k=0.15 seed 7 +0.088), so
+  the joint choice exists and is measurable.
+  With the opposite removed (k=0), there is no joint value at all:
+  the joint choice does not exist.
+  Note the sign flips: at k=0.45 the opposite HURTS the joint
+  overlap (0.78 < 0.90, 0.45 < 0.72), while at k=0.15 seed 7 under
+  amnesia it HELPS (0.812 > 0.724). The principle is about the
+  opposite EXISTING (a nonzero, measurable effect), not about it
+  helping. A hostile opposite still makes the choice exist.
+  Limit: this uses the README summary values only. A full
+  per-seed entropy would need the per-seed distributions, which
+  are not in the summary; the effect-size test is the honest
+  measurement available from these real numbers.
