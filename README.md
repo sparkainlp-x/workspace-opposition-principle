@@ -16,6 +16,17 @@ choice. The "in every aspect" part holds exactly when the aspects are
 coupled through one shared reality; when aspects are independent, only
 the affected aspect loses its choice.
 
+## Play the game
+
+**Opposition** — keep the choice alive across 10 rounds. Feed the losing
+side to keep the opposite possible, in Coupled mode (one shared state; one
+collapse kills Phase, Memory and Observation at once) and Independent mode
+(aspects die one by one). Built on the measured numbers above.
+
+Play it here: https://muse.ai/s/opposition-xmf6xgxqdxl1rxrxm/jZD4USEirrOinXpLf556Igvfe3f7viU2QC-JNOooZvE
+
+The standalone game file is `opposition.html` in this repo.
+
 ## What is measured here
 
 Two deterministic simulations (classical, no quantum hardware, no
@@ -47,6 +58,7 @@ consciousness claimed):
 
 | File | What it is |
 |---|---|
+| `opposition.html` | The standalone Opposition game (playable in a browser) |
 | `opposition_principle.py` | Abstract test (entropy, coupled vs independent aspects) |
 | `opposition_principle_real.py` | Real-input test (yin-yang membrane numbers) |
 | `results_summary.md` | Measured results for both tests |
